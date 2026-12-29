@@ -1,0 +1,24 @@
+{
+  "name": "SwapMotion Studio — AI Face Swap & Motion Control",
+  "short_name": "SwapMotion",
+  "description": "Free open-source mobile studio for on-device Face Swap, Face Map, and Motion Control using MediaPipe, Wan 2.2 Animate, and LivePortrait.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0f12",
+  "theme_color": "#0d0f12",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
